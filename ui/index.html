@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Facet · Catalog search</title>
+  <link rel="stylesheet" href="/ui/style.css">
+  <script defer src="/ui/common.js"></script>
+  <script defer src="/ui/app.js"></script>
+</head>
+<body style="--ink:#155948">
+<main>
+  <header><strong>Facet</strong><small>● Local workspace</small></header>
+  <section>
+    <small>Catalog search</small>
+    <h1>Find your workspace.</h1>
+    <form id="form">
+      
+      <div class="row">
+        <input id="q" aria-label="Request" type="text" name="q" value="Black chairs under €150 in stock" maxlength="1000" required>
+        <button id="submit">Search →</button>
+      </div>
+      <nav aria-label="Examples"><button type="button">Black chairs under €150 in stock</button><button type="button">Standing desks</button><button type="button">Lamps without brass</button><button type="button">Chairs up to €129</button></nav>
+    </form>
+  </section>
+  <div role="status" id="status">Choose an example or enter a request.</div>
+  <div id="results" aria-live="polite"></div>
+</main>
+</body>
+</html>
