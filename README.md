@@ -2,6 +2,7 @@
 
 
 <img width="2416" height="1490" alt="facet1" src="https://github.com/user-attachments/assets/5d666ea8-7a67-4421-aef3-bf386f17bfd8" />
+
 **1. Technologies used**
 
 | Technology | Purpose |
