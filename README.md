@@ -1,5 +1,38 @@
 # Facet — Intelligent product search
 
+
+<img width="2416" height="1490" alt="facet1" src="https://github.com/user-attachments/assets/5d666ea8-7a67-4421-aef3-bf386f17bfd8" />
+**1. Technologies used**
+| Technology | Purpose |
+|---|---|
+| Python | Backend and search logic |
+| Scikit-learn | Machine learning and information retrieval |
+| TF-IDF | Text vectorization |
+| Character N-grams | Partial word and spelling similarity |
+| Cosine similarity | Product relevance scoring |
+| Regex | Query and constraint extraction |
+| FastAPI | REST API |
+| Pydantic | Input validation |
+| Uvicorn | Application server |
+| HTML, CSS, JavaScript | Interactive UI |
+| unittest, HTTPX | Automated testing |
+
+**2. Features and how they work**
+| Feature | Implementation | Type |
+|---|---|---|
+| Query vectorization | TF-IDF | ML/NLP |
+| Product indexing | TF-IDF | ML/NLP |
+| Partial word matching | Character N-grams | NLP |
+| Relevance calculation | Cosine similarity | Mathematics |
+| Price extraction | Regex | Rules |
+| Product category detection | Regex | Rules |
+| Color and material detection | Keyword matching | Rules |
+| Negative attributes | Exclusion filters | Rules |
+| Stock verification | Python comparison | Rules |
+| Product ranking | Similarity sorting | Algorithm |
+| Product ID export | Clipboard API | JavaScript |
+
+
 Rank 11 fictional products with character n-gram TF-IDF. Try **black chairs under €149 in stock**. Forma costs exactly €149 and should be excluded. Switch to **up to €149** to include it. Copy ranked IDs for a downstream store.
 
 The engine combines cosine similarity with explicit stock, euro price and attribute checks. Read the required attribute vocabulary in engine.py. Use English queries with under, below, above, over, up to, in stock or without followed by a single attribute. Unrecognized words are soft ranking signals. This small example does not support arbitrary negation, currency conversion or semantic embeddings. Scores measure text overlap.
